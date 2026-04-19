@@ -1,0 +1,62 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Lint Project",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$tsc"
+			]
+		},
+		{
+			"label": "Lint Server Stability",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$tsc"
+			]
+		},
+		{
+			"label": "Check Port 3006",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/c",
+				"netstat -ano | findstr :3006"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Find Process on Port 3007",
+			"type": "shell",
+			"command": "cmd.exe"
+		},
+		{
+			"label": "Find Process on Port 3007",
+			"type": "shell",
+			"command": "cmd.exe"
+		},
+		{
+			"label": "Find Process on Port 3007",
+			"type": "shell",
+			"command": "cmd.exe"
+		},
+		{
+			"label": "Find Process on Port 3007",
+			"type": "shell",
+			"command": "cmd.exe"
+		}
+	]
+}

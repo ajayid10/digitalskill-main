@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "name": "kola",
+      "email": "ajayid10@gmail.com",
+      "password": "$2b$10$RVLKWzp/GR8O9AQannaRt.JxzFJW8QW/3DnK4wmeiWL7TIrbpKG9m",
+      "role": "student"
+    },
+    {
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "$2b$10$gVjt.XY/4mSZrThpbjE7OOQ0KRrC7GlOd0ldfMfE1TdaDZPuEH3fS",
+      "role": "student"
+    }
+  ],
+  "progress": {},
+  "generatedVideos": [],
+  "typingScores": []
+}
